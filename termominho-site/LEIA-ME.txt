@@ -1,0 +1,19 @@
+SITE TERMOMINHO
+===============
+
+Ficheiros:
+  index.html   - o conteúdo da página
+  style.css    - cores, letras e layout
+  script.js    - menu no telemóvel e formulário de contacto
+  images/      - o logótipo
+
+ANTES DE PUBLICAR, alterar (procura "ALTERAR" nos ficheiros):
+  1. index.html - telefone (aparece 2 vezes, nos links "tel:")
+  2. index.html - email, morada e horário na secção Contacto
+  3. index.html - zona de atuação e localidades
+  4. script.js  - COMPANY_EMAIL, o email que recebe os pedidos
+
+Para ver o site: faz duplo clique em index.html.
+
+Para publicar de graça: GitHub Pages ou Netlify (arrastar a pasta).
+Pede autorização à Termominho antes de pôr o site na internet.
